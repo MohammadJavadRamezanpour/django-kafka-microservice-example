@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# Django
+*/db.sqlite3
+*/media/
+*/staticfiles/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Docker
+*.log
